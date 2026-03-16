@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>💰 Group Expense Splitter</h1>
+
+<label for="numPeople">Number of people:</label>
+<input type="number" id="numPeople" min="1" placeholder="e.g. 8">
+
+<h2>Payers</h2>
+<p>Add only people who paid.</p>
+<div id="payers"></div>
+<button onclick="addPayer()">Add Payer</button>
+
+<button id="calcBtn" onclick="calculate()">Calculate</button>
+
+<h2>Results:</h2>
+<div id="results"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
